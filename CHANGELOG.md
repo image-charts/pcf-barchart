@@ -1,6 +1,6 @@
 # Changelog
 
-## [1.0.0] - 2026-11-29
+## [1.0.0] - 2026-12-29
 
 ### Added
 - Initial release of Image-Charts Bar Chart Generator PCF component
