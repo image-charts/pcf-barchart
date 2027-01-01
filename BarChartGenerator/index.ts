@@ -3,7 +3,7 @@
  *
  * Generates signed Image-Charts Bar Charts for Microsoft Power Apps.
  *
- * @version 1.0.0
+ * @version 1.0.2
  * @see https://documentation.image-charts.com/bar-charts/
  */
 

@@ -2,7 +2,7 @@
  * Image-Charts PCF Utilities
  * Shared utilities for all Image-Charts PCF components
  *
- * @version 1.0.0
+ * @version 1.0.2
  */
 
 // ============================================================
@@ -467,6 +467,6 @@ export function parseAdvancedOptions(options: string | undefined): Record<string
 // Exports
 // ============================================================
 
-export const IMAGE_CHARTS_VERSION = '1.0.0';
+export const IMAGE_CHARTS_VERSION = '1.0.2';
 export const DEFAULT_DEBOUNCE_MS = 300;
 export const DEFAULT_TIMEOUT_MS = 15000;

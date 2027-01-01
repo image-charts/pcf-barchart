@@ -2,7 +2,7 @@
 <manifest>
   <control namespace="ImageCharts"
            constructor="BarChartGenerator"
-           version="1.0.0"
+           version="1.0.2"
            display-name-key="BarChartGenerator"
            description-key="Generates signed Image-Charts Bar Charts for Power Apps"
            control-type="standard">
